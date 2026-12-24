@@ -1,0 +1,6 @@
+﻿{
+  "sourceFormat": "NEWLINE_DELIMITED_JSON",
+  "sourceUris": ["gs://v7p3r-raw-data/analysis_results/*.json"],
+  "autodetect": true,
+  "maxBadRecords": 100
+}
